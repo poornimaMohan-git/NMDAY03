@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      height: 100vh;
+    }
+    .sidebar {
+      width: 220px;
+      background-color: #520b5c;
+      color: white;
+      padding: 20px;
+    }
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .sidebar a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin: 15px 0;
+    }
+    .sidebar a:hover {
+      background-color: #6b0685;
+      padding-left: 10px;
+    }
+    .main {
+      flex: 1;
+      background-color: #ecf0f1;
+      padding: 20px;
+    }
+    .header {
+      background-color: #da701a;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background-color: rgb(203, 236, 80);
+      padding: 20px;
+      flex: 1;
+      min-width: 200px;
+      box-shadow: 0 2px 4px rgba(83, 5, 156, 0.1);
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>Dashboard</h2>
+  <a href="#">Home</a>
+  <a href="#">Analytics</a>
+  <a href="#">Settings</a>
+  <a href="#">Logout</a>
+</div>
+
+<div class="main">
+  <div class="header">
+    <h1>Welcome Back To OASYS INSTITUTE OF TECHNOLOGY</h1>
+    <h3>DEPARTMENT OF  INFORMATION  TECHNOLOGY</h3>
+    <h3>POORNIMA MOHAN <br> ASSISTANT PROFESSOR</h3>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>NO OF STUDENTS</h3>
+      <p>455</p>
+    </div>
+    <div class="card">
+      <h3>NO OF STUDENTS APPLIED GATE EXAM</h3>
+      <p>321</p>
+    </div>
+    <div class="card">
+      <h3>GATE ACHIEVERS</h3>
+      <p>210</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
